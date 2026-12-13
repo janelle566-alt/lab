@@ -320,8 +320,7 @@ Examine saturated and unsaturated fatty acid models.
 
 4.  Explain how double bonds affect molecular shape.
 
-**\
-**
+**\**
 
 **B. Triglycerides**
 
@@ -359,7 +358,7 @@ Examine a triglyceride model.
 
 A diagram of a phospholipid molecule showing a polar head group and two nonpolar fatty acid tails. The head has a phosphate group, while the tails extend as long hydrocarbon chains, illustrating the molecule's structure with a water-attracting (hydrophilic) head and water-repelling (hydrophobic) tails.
 
-**Figure 4.7;** a phospholipid. From <https://www.researchgate.net/profile/Ebrahim-Zahrabi/publication/297161568/figure/fig1/AS:336950331494401@1457346627123/molecular-structure-of-phospholipid-Figure-2.png>
+**Figure 4.7;** a phospholipid. From [https://www.researchgate.net/profile/Ebrahim-Zahrabi/publication/297161568/figure/fig1/AS:336950331494401\@1457346627123/molecular-structure-of-phospholipid-Figure-2.png](https://www.researchgate.net/profile/Ebrahim-Zahrabi/publication/297161568/figure/fig1/AS:336950331494401@1457346627123/molecular-structure-of-phospholipid-Figure-2.png){.uri}
 
 Phospholipids are major components of cell membranes. A phospholipid has a hydrophilic head region and hydrophobic fatty acid tails. Because it has both water-attracting and water-repelling regions, it is described as **amphipathic**.
 
@@ -434,8 +433,7 @@ Examine a general amino acid model.
 
 5.  From your review of amino acids in your textbook, describe why the R group is significant.
 
-**\
-**
+**\**
 
 **B. Amino Acid Categories**
 
@@ -443,17 +441,12 @@ Using an amino acid chart from figure 4.1 below, identify one example of each ty
 
 Table 4.1. Examples of amino acids based on the R-group structural differences.
 
-  -----------------------------------------------------------------------
-      **Category**     **Example Amino Acid**
-  -------------------- --------------------------------------------------
-        Nonpolar       
-
-         Polar         
-
-         Acidic        
-
-         Basic         
-  -----------------------------------------------------------------------
+| **Category** | **Example Amino Acid** |
+|:------------:|:-----------------------|
+|   Nonpolar   |                        |
+|    Polar     |                        |
+|    Acidic    |                        |
+|    Basic     |                        |
 
 ![My Image 1](images/lab04-take-home/fig-15.jpg){.no-invert width="7.038880139982502in" height="5.432082239720035in"}
 
@@ -525,8 +518,7 @@ A diagram illustrating the bonding pattern between a purine and a pyrimidine bas
 
 **Fig. 4.13:** bonding pattern of a puring end pyrimidine.
 
-**\
-**
+**\**
 
 **DNA**
 
@@ -566,17 +558,12 @@ Complete the comparison table.
 
 **Table 4.2. Comparison Table: DNA vs RNA**
 
-  ------------------------------------------------------------------------------
-  **Feature**               **DNA**                    **RNA**
-  ------------------------- -------------------------- -------------------------
-  Sugar                                                
-
-  Bases                                                
-
-  Usual number of strands                              
-
-  Major function                                       
-  ------------------------------------------------------------------------------
+| **Feature**             | **DNA** | **RNA** |
+|:------------------------|:--------|:--------|
+| Sugar                   |         |         |
+| Bases                   |         |         |
+| Usual number of strands |         |         |
+| Major function          |         |         |
 
 ## **Part V. Functional Groups in Biological Molecules**
 
@@ -588,19 +575,13 @@ Functional groups are specific groups of atoms that give molecules characteristi
 
 **Table** **4.3. Functional Groups: Structure, Examples, and Biological Importance**
 
-  --------------------------------------------------------------------------------------------------------------------------
-  **Functional Group**   **General Structure**   **Example of Molecule/Class** **Where Found**   **Biological Importance**
-  ---------------------- ----------------------- ----------------------------------------------- ---------------------------
-  Hydroxyl                                                                                       
-
-  Carboxyl                                                                                       
-
-  Amino                                                                                          
-
-  Phosphate                                                                                      
-
-  Methyl                                                                                         
-  --------------------------------------------------------------------------------------------------------------------------
+| **Functional Group** | **General Structure** | **Example of Molecule/Class** **Where Found** | **Biological Importance** |
+|:---------------|:---------------|:------------------------|:---------------|
+| Hydroxyl |  |  |  |
+| Carboxyl |  |  |  |
+| Amino |  |  |  |
+| Phosphate |  |  |  |
+| Methyl |  |  |  |
 
 ## **Part VI. Synthesis: Structure Determines Function**
 
@@ -610,17 +591,12 @@ Choose one molecule from each class and explain how its structure supports its f
 
 **Table 4.4. Examples of biological molecules' features and function(s)**
 
-  ------------------------------------------------------------------------------------
-  **Biological Molecule**   **Structural Feature**          **Biological Function**
-  ------------------------- ------------------------ ------ --------------------------
-  Carbohydrate example                                      
-
-  Lipid example                                             
-
-  Protein example                                           
-
-  Nucleic acid example                                      
-  ------------------------------------------------------------------------------------
+| **Biological Molecule** | **Structural Feature** |     | **Biological Function** |
+|:------------------|:-----------------|---------------|:------------------|
+| Carbohydrate example    |                        |     |                         |
+| Lipid example           |                        |     |                         |
+| Protein example         |                        |     |                         |
+| Nucleic acid example    |                        |     |                         |
 
 **\
 Final Reflection**
@@ -715,8 +691,7 @@ In one well-developed paragraph, explain why structure is essential to biologica
 
 20. Compare DNA and RNA in terms of sugar, bases, strand numbers, and function.
 
-**\
-**
+**\**
 
 ## **Student Ancillaries**
 
@@ -728,62 +703,33 @@ MolView is an easy-to-use chemical sketcher and viewer for small molecules. Expl
 
 ## **Appendix: Molecular Structure of Biological Molecules**
 
-  ---------------------------------------------------------------------------------------------------------------------------------------------
-  **Term**                 **Definition**
-  ------------------------ --------------------------------------------------------------------------------------------------------------------
-  Amino Acid               A molecule containing an amino group, carboxyl group, hydrogen, and variable R group; building blocks of proteins.
-
-  Amino Group              A functional group (-NH2) consisting of nitrogen bonded to hydrogen; found in amino acids.
-
-  Amphipathic              Having both hydrophilic (water-attracting) and hydrophobic (water-repelling) regions.
-
-  Carbohydrate             A biological molecule composed of carbon, hydrogen, and oxygen, used for energy and structure.
-
-  Carboxyl Group           A functional group (-COOH) that acts as an acid and is found in many organic molecules.
-
-  Disaccharide             A carbohydrate formed by two monosaccharides linked together by a glycosidic bond.
-
-  Fatty Acid               A lipid component consisting of a carboxyl group and a long hydrocarbon chain.
-
-  Functional Group         A specific group of atoms that gives a molecule its chemical properties.
-
-  Glycosidic Linkage       A covalent bond that joins two monosaccharides in a carbohydrate.
-
-  Hydrolysis               A chemical reaction that breaks bonds by adding water.
-
-  Hydroxyl Group           A functional group (-OH) that is polar and increases solubility in water.
-
-  Lipid                    A group of hydrophobic biological molecules including fats, phospholipids, and sterols.
-
-  Macromolecule            A large biological molecule composed of many smaller subunits.
-
-  Monomer                  A small molecular subunit that can join with others to form a polymer.
-
-  Monosaccharide           A single sugar molecule, such as glucose; the simplest form of carbohydrate.
-
-  Nucleic Acid             A macromolecule (DNA or RNA) that stores and transmits genetic information.
-
-  Nucleotide               The monomer of nucleic acids, consisting of a phosphate group, sugar, and nitrogenous base.
-
-  Peptide Bond             A covalent bond that links amino acids together in proteins.
-
-  Phosphate Group          A functional group (PO4) involved in energy transfer and found in nucleotides.
-
-  Phospholipid             A lipid with a hydrophilic head and hydrophobic tails that forms cell membranes.
-
-  Polymer                  A large molecule made of repeating monomer units.
-
-  Polysaccharide           A carbohydrate composed of many linked monosaccharides.
-
-  Protein                  A macromolecule made of amino acid chains that performs various cellular functions.
-
-  R Group                  The variable side chain of an amino acid that determines its properties.
-
-  Saturated Fatty Acid     A fatty acid with no double bonds, resulting in a straight chain.
-
-  Sterol                   A lipid with a four-ring carbon structure, such as cholesterol.
-
-  Triglyceride             A lipid composed of glycerol and three fatty acids, used for energy storage.
-
-  Unsaturated Fatty Acid   A fatty acid containing one or more double bonds causing bends in the chain.
-  ---------------------------------------------------------------------------------------------------------------------------------------------
+| **Term** | **Definition** |
+|:---------------|:------------------------------------------------------|
+| Amino Acid | A molecule containing an amino group, carboxyl group, hydrogen, and variable R group; building blocks of proteins. |
+| Amino Group | A functional group (-NH2) consisting of nitrogen bonded to hydrogen; found in amino acids. |
+| Amphipathic | Having both hydrophilic (water-attracting) and hydrophobic (water-repelling) regions. |
+| Carbohydrate | A biological molecule composed of carbon, hydrogen, and oxygen, used for energy and structure. |
+| Carboxyl Group | A functional group (-COOH) that acts as an acid and is found in many organic molecules. |
+| Disaccharide | A carbohydrate formed by two monosaccharides linked together by a glycosidic bond. |
+| Fatty Acid | A lipid component consisting of a carboxyl group and a long hydrocarbon chain. |
+| Functional Group | A specific group of atoms that gives a molecule its chemical properties. |
+| Glycosidic Linkage | A covalent bond that joins two monosaccharides in a carbohydrate. |
+| Hydrolysis | A chemical reaction that breaks bonds by adding water. |
+| Hydroxyl Group | A functional group (-OH) that is polar and increases solubility in water. |
+| Lipid | A group of hydrophobic biological molecules including fats, phospholipids, and sterols. |
+| Macromolecule | A large biological molecule composed of many smaller subunits. |
+| Monomer | A small molecular subunit that can join with others to form a polymer. |
+| Monosaccharide | A single sugar molecule, such as glucose; the simplest form of carbohydrate. |
+| Nucleic Acid | A macromolecule (DNA or RNA) that stores and transmits genetic information. |
+| Nucleotide | The monomer of nucleic acids, consisting of a phosphate group, sugar, and nitrogenous base. |
+| Peptide Bond | A covalent bond that links amino acids together in proteins. |
+| Phosphate Group | A functional group (PO4) involved in energy transfer and found in nucleotides. |
+| Phospholipid | A lipid with a hydrophilic head and hydrophobic tails that forms cell membranes. |
+| Polymer | A large molecule made of repeating monomer units. |
+| Polysaccharide | A carbohydrate composed of many linked monosaccharides. |
+| Protein | A macromolecule made of amino acid chains that performs various cellular functions. |
+| R Group | The variable side chain of an amino acid that determines its properties. |
+| Saturated Fatty Acid | A fatty acid with no double bonds, resulting in a straight chain. |
+| Sterol | A lipid with a four-ring carbon structure, such as cholesterol. |
+| Triglyceride | A lipid composed of glycerol and three fatty acids, used for energy storage. |
+| Unsaturated Fatty Acid | A fatty acid containing one or more double bonds causing bends in the chain. |
