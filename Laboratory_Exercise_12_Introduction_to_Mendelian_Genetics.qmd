@@ -84,19 +84,17 @@ In pea plants, **purple flowers (P)** are dominant to **white flowers (p\*)**. C
 
 Because each gamete receives only **one allele** for the gene, the **PP** parent can produce only **P** gametes, and the **p\*p\*** parent can produce only **p\*** gametes. This follows Mendel's principle of segregation.
 
-- Gametes from **PP**: **\_\_\_\_\_, \_\_\_\_\_**
+- Gametes from **PP**: **\_P\_\_\_\_, \_\_P\_\_\_**
 
-- Gametes from **p\*p\***: **\_\_\_\_\_, \_\_\_\_\_**
+  - Gametes from **p\* *p\**** *: **\_p\******\_\_\_\_, \_\_\_p\*\_\_**
 
 **Step 2. Set up the Punnett square**
 
 **Fill in the outer boxes below**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-                                                  
-  ----------------------- ----------------------- -----------------------
+------------------------------------------------------------------------
 
 **Step 3. Identify the offspring genotypes**
 
@@ -136,11 +134,9 @@ You can use the following method for every problem:
 
 3.  **Draw a 2 × 2 Punnett square** for a monohybrid cross.
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-                                                  
-  ----------------------- ----------------------- -----------------------
+------------------------------------------------------------------------
 
 4.  Place one **allele** from each parent in one of the outside boxes.
 
@@ -162,15 +158,15 @@ In pea plants, **tall (T)** is dominant to **short (t\*)**. Cross a **homozygous
 
 **You must determine:**
 
-- The gametes from each parent
+- The gametes from each parent Parent 1: T,T Parent 2: Tt\*
 
 - The Punnett square
 
-- The offspring genotypes
+- The offspring genotypes 2 TT, 2 Tt\*
 
-- The genotypic ratio
+- The genotypic ratio 1TT : 1 Tt\*
 
-- The phenotypic ratio
+- The phenotypic ratio 4 tall: 0 short
 
 **Problem 2: Heterozygous × Heterozygous**
 
@@ -184,9 +180,9 @@ In pea plants, **yellow seeds (Y)** are dominant to **green seeds (y\*)**. Cross
 
 - The Punnett square
 
-- The genotypic ratio
+- The genotypic ratio 1 YY 2Yy\* 1y\* y\* 1:2:1
 
-- The phenotypic ratio
+- The phenotypic ratio 3:yellow 1:green
 
 A heterozygote × heterozygote monohybrid cross is the classic cross that produces a **1:2:1 genotypic ratio** and a **3:1 phenotypic ratio** under complete dominance.
 
@@ -200,13 +196,13 @@ In pea plants, **round seeds (R)** are dominant to **wrinkled seeds (r\*)**. Cro
 
 **Students should determine:**
 
-- The gametes from each parent
+- The gametes from each parent Parent 1: R, r\* Parent 2: r\*, r\*
 
 - The Punnett square
 
-- The genotypic ratio
+- The genotypic ratio 2Rr\* 2r\* r\*
 
-- The phenotypic ratio
+- The phenotypic ratio 1Rr*:1 r*\* r\*
 
 **Problem 4: Homozygous Recessive × Homozygous Recessive**
 
@@ -220,9 +216,9 @@ In pea plants, **green pods (g\*)** are recessive to **yellow pods (G)**. Cross 
 
 - The Punnett square
 
-- The genotype of all offspring
+- The genotype of all offspring 100% homozygous recessive
 
-- The phenotype of all offspring
+- The phenotype of all offspring 100% green pods
 
 **Problem 5: Test Cross**
 
@@ -257,9 +253,9 @@ A **black rabbit** is crossed with a **white rabbit**, and **half** of the offsp
 
 **Questions**
 
-- What must the genotype of the white rabbit be?
+- What must the genotype of the white rabbit be? b*b*
 
-- What must the genotype of the black rabbit be?
+- What must the genotype of the black rabbit be? Bb\*
 
 - Draw the Punnett square that explains the results.
 
@@ -272,11 +268,11 @@ A purple-flowered plant has the genotype **P\_**, meaning its second allele is u
 
 **Questions**
 
-1.  If the unknown purple-flowered plant is **PP**, what offspring are expected?
+1.  If the unknown purple-flowered plant is **PP**, what offspring are expected? PPxpp 100% Pp\* 100% purple 0% white
 
-2.  If the unknown purple-flowered plant is **Pp\***, what offspring are expected?
+2.  If the unknown purple-flowered plant is **Pp***, what offspring are expected? Pp* x p*p* 50%Pp\* 50%p*p*
 
-3.  What result would prove that the unknown parent is **heterozygous**?
+3.  What result would prove that the unknown parent is **heterozygous**? Seeing even one white-flowered offspring indicates the unknown purple parent carries the recessive allel and is heterozygous Pp\*
 
 A **test cross** uses a homozygous recessive individual to identify the genotype of an organism showing the dominant phenotype.
 
@@ -287,11 +283,11 @@ Two red-flowered plants are crossed, and the offspring include **75% red-flowere
 
 **Questions**
 
-- What are the most likely genotypes of the two parents?
+- What are the most likely genotypes of the two parents? Rr xRr\*
 
 - Draw the Punnett square for the cross.
 
-- Why are white-flowered offspring possible even though both parents are red?
+- Why are white-flowered offspring possible even though both parents are red? both parents carry one recessive allele. When an offspring inherits the recessive allele from each parent, it becomes homozygous recessive and produces white flowers.
 
 Note: A **3:1 phenotypic ratio** is the classic result of a heterozygote × heterozygote monohybrid cross when one allele is completely dominant over the other.
 
@@ -306,11 +302,11 @@ Two heterozygous short-haired dogs are crossed.
 
 **Questions**
 
-- What is the probability that an offspring will be **long-haired**?
+- What is the probability that an offspring will be **long-haired**? 25%
 
-- What is the probability that an offspring will be **heterozygous**?
+- What is the probability that an offspring will be **heterozygous**? 50%
 
-- If this cross produces **four puppies**, how many would you *expect* to be short-haired?
+- If this cross produces **four puppies**, how many would you *expect* to be short-haired? 3 puppies
 
 Remember: Punnett squares predict **expected proportions**, not guaranteed outcomes for a small number of offspring.
 
@@ -321,20 +317,19 @@ A smooth-kernel plant is crossed with a wrinkled-kernel plant. Among the offspri
 
 **Questions**
 
-1.  What is the genotype of the wrinkled-kernel plant?
+1.  What is the genotype of the wrinkled-kernel plant? s\* s\*
 
-2.  What are the two possible genotypes of the smooth-kernel parent before the cross is analyzed?
+2.  What are the two possible genotypes of the smooth-kernel parent before the cross is analyzed? SS, Ss\*
 
-3.  Based on the fact that **all offspring are smooth**, what is the most likely genotype of the smooth-kernel parent?
+3.  Based on the fact that **all offspring are smooth**, what is the most likely genotype of the smooth-kernel parent? SS
 
 4.  Draw the Punnett square that supports your answer.
 
-**\
-**
+**\**
 
 ## **Extensions of Monohybrid Crosses**
 
-Not all inherited traits follow the simple dominant--recessive pattern first described by Mendel in pea plants. Although Mendel's work established the basic principles of segregation and inheritance, later studies demonstrated that some traits exhibit alternative inheritance patterns, including codominance, incomplete dominance, and sex-linked inheritance. These patterns can still be analyzed using the same general approach as a standard monohybrid cross, but the relationship between genotype and phenotype differs from that seen in complete dominance. [\[Experiment\...gor Mendel\]](http://www.mendelianum.cz/images/files/Mendel-paper-1866-english.pdf), [\[en.wikipedia.org\]](https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization)
+Not all inherited traits follow the simple dominant--recessive pattern first described by Mendel in pea plants. Although Mendel's work established the basic principles of segregation and inheritance, later studies demonstrated that some traits exhibit alternative inheritance patterns, including codominance, incomplete dominance, and sex-linked inheritance. These patterns can still be analyzed using the same general approach as a standard monohybrid cross, but the relationship between genotype and phenotype differs from that seen in complete dominance. [\[Experiment...gor Mendel\]](http://www.mendelianum.cz/images/files/Mendel-paper-1866-english.pdf), [\[en.wikipedia.org\]](https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization)
 
 In the following sections, you will examine three important extensions of Mendelian inheritance. For each pattern, you should determine the parental genotypes, identify the possible gametes, construct a Punnett square, and then predict both the genotypic and phenotypic outcomes of the cross. Although the Punnett square method remains the same, interpretation of the offspring changes depending on the dominance relationship between the alleles or on whether the gene is carried on an autosome or a sex chromosome.
 
@@ -356,13 +351,10 @@ In cattle, red coat color (**Cᴿ**) and white coat color (**Cᵂ**) are codomin
 
 - Each parent produces Cᴿ and Cᵂ gametes.
 
-  ------------------------------------------------------------------------
-  **         **            **Cᴿ       **            **Cᵂ**
-  ------------------------ ------------------------ ----------------------
-  **Cᴿ  **                 **CᴿCᴿ   **              **CᴿCᵂ**
-
-  **Cᵂ  **                 **CᴿCᵂ   **              **CᵂCᵂ**
-  ------------------------------------------------------------------------
+  |         | **Cᴿ**    | **Cᵂ**   |
+  |:--------|:----------|:---------|
+  | **Cᴿ**  | **CᴿCᴿ**  | **CᴿCᵂ** |
+  | **Cᵂ**  | **CᴿCᵂ**  | **CᵂCᵂ** |
 
 **Offspring genotypes:**
 
@@ -434,19 +426,16 @@ Color blindness is X-linked recessive. Cross a carrier female with a normal male
 
 **Possible gametes:** Write down the gametes in the spaces below
 
-- **Female gametes: \_\_\_\_, \_\_\_\_\_**
+- **Female gametes: \_\_XᴺXᴺ\_\_, \_XᴺY\_\_\_\_**
 
-- **Male gametes: \_\_\_\_\_, \_\_\_\_**
+- **Male gametes: \_\_XᴺXⁿ\_\_\_, \_\_XᴺY\_\_**
 
 Complete the Punnett Square below.
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
-
-**       **
+\
+----------------------- ----------------------- -----------------------
 
 **Offspring genotypes and phenotypes:**
 
@@ -460,9 +449,9 @@ Complete the Punnett Square below.
 
 **Predicted outcomes:**
 
-- **Daughters: \_\_\_\_\_% normal, \_\_\_\_\_% carriers**
+- **Daughters: \_\_25\_\_\_% normal, \_\_\_25\_\_% carriers**
 
-- **Sons: \_\_\_\_\_% normal, \_\_\_\_\_% color-blind**
+- **Sons: \_\_25\_\_\_% normal, \_25\_\_\_\_% color-blind**
 
 This cross demonstrates why X-linked recessive traits are commonly observed in males: a male needs only one recessive allele on his single X chromosome in order to express the phenotype.
 
@@ -472,51 +461,45 @@ This cross demonstrates why X-linked recessive traits are commonly observed in m
 
 1.  **Color blindness is X-linked recessive. Cross a color-blind male (XⁿY) with a normal homozygous female (XᴺXᴺ). What are the genotypes and phenotypes of all offspring?**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 2.  **Cross a carrier female (XᴺXⁿ) with a color-blind male (XⁿY).** What fraction of daughters will be color-blind, and what fraction of sons will be color-blind?
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 3.  **Hemophilia is an X-linked recessive trait. A carrier mother and a normal father have children. What is the probability that a son will have hemophilia? What is the probability that a daughter will be a carrier?**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 4.  **A woman has normal vision, but her father was color-blind. She has children with a normal-vision man. What must the woman's genotype be, and what is the probability that one of their sons will be color-blind?** <https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization>
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 5.  **A normal-vision father and a normal-vision mother have a color-blind son. What must the mother's genotype be? Could a daughter in this family be color-blind? Explain your answer.**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 6.  **A color-blind female is crossed with a normal male. Determine the genotypes and phenotypes of all daughters and all sons. Explain how this cross differs from an autosomal recessive cross.**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 7.  **Why is the notation for sex-linked crosses different from that used in autosomal monohybrid crosses? Relate your answer to the fact that the Y chromosome often lacks a corresponding allele for many X-linked genes.**
 
@@ -548,11 +531,10 @@ In incomplete dominance, neither allele is completely dominant over the other, a
 
 Complete the Punnett Square below.
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 **Offspring genotypes:**
 
@@ -580,51 +562,45 @@ This example shows that in incomplete dominance the heterozygote has an intermed
 
 1.  **In snapdragons, cross a red flower (CᴿCᴿ) with a white flower (CᵂCᵂ). What genotype and phenotype will all offspring have?**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 2.  **Cross a pink flower (CᴿCᵂ) with a white flower (CᵂCᵂ). Determine the expected offspring genotypes and phenotypes.**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 3.  **In a species of fish, blue scales (BᴮBᴮ) and yellow scales (BʸBʸ) show incomplete dominance, and heterozygotes are green. Cross two green fish and determine the expected genotypic and phenotypic ratios.**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 4.  **A pink snapdragon is crossed with a red snapdragon. What fraction of the offspring will be pink, and what fraction will be red?**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 5.  **Two flowers produce offspring in the ratio 1 red : 2 pink : 1 white. What were the parental genotypes, and how does the ratio support your answer?**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 6.  **A breeder crosses two flowers and observes 50% pink and 50% white offspring, with no red offspring. What were the parental genotypes? Draw the Punnett square to support your answer.**
 
-  ----------------------- ----------------------- -----------------------
-                                                  
+------------------------------------------------------------------------
 
-  **  **                                          
-  ----------------------- ----------------------- -----------------------
+\
+----------------------- ----------------------- -----------------------
 
 7.  **Explain why incomplete dominance can appear similar to "blending inheritance" at first glance yet still follows predictable Mendelian segregation patterns.**
 
@@ -694,17 +670,12 @@ Each parent produces:
 
 Complete the following table.
 
-  --------------------------------------------------------------------------
-                       RY            Ry\*           r\*Y          r\*y\*
-  -------------- -------------- -------------- -------------- --------------
-        RY                                                    
-
-       Ry\*                                                   
-
-       r\*Y                                                   
-
-      r\*y\*                                                  
-  --------------------------------------------------------------------------
+|        |    RY    |    Ry\*    |   r\*Y   |  r\*y\*  |
+|--------|:--------:|:----------:|:--------:|:--------:|
+| RY     |   RRYY   |   RRYy\*   |  Rr\*YY  |  RrYy\*  |
+| Ry\*   |  RRYy\*  |   RRy*y*   |  RrYy\*  |  Rry*y*  |
+| r\*Y   |  Rr\*YY  |   RrYy\*   |  r*r*YY  | r*r*Yy\* |
+| r\*y\* | Rr\*Yy\* | Rr*y\**y\* | r*r*Yy\* | r*r*y*y* |
 
 **Step 3: Determine phenotypes**
 
@@ -718,17 +689,17 @@ Complete the following table.
 
 **Step 4: Count phenotypes**
 
-- Round Yellow = \_\_\_\_\_\_
+- Round Yellow = \_\_\_9\_\_\_
 
-- Round Green = \_\_\_\_\_\_
+- Round Green = \_\_3\_\_\_\_
 
-- Wrinkled Yellow = \_\_\_\_\_\_
+- Wrinkled Yellow = \_\_\_3\_\_\_
 
-- Wrinkled Green = \_\_\_\_\_\_
+- Wrinkled Green = \_\_\_\_1\_\_
 
 **Final Answer**
 
-**Phenotypic ratio: \_\_\_\_\_\_: \_\_\_\_\_\_: \_\_\_\_\_\_: \_\_\_\_\_\_**
+**Phenotypic ratio: \_\_\_9\_\_\_: \_\_\_\_3\_\_: \_3\_\_\_\_\_: \_\_\_\_\_1\_**
 
 **Conclusion**
 
@@ -758,15 +729,9 @@ In pea plants:
 
 - Determine the phenotypic ratio
 
-  -------------- -------------- -------------- -------------- --------------
-                                                              
+  ------------------------------------------------------------------------
 
-                                                              
-
-                                                              
-
-                                                              
-  -------------- -------------- -------------- -------------- --------------
+  ------------------------------------------------------------------------
 
 **Simple Problem 2**
 
@@ -978,9 +943,9 @@ Dihybrid crosses extend the principles learned in monohybrid crosses by examinin
 
 - Mendel, G. (1865), *Experiments in Plant Hybridization*, English translations available at:
 
-    - <http://www.mendelweb.org/Mendel.html>
+  - <http://www.mendelweb.org/Mendel.html>
 
-    - <http://www.esp.org/books/bateson/mendel/facsimile/contents/bateson-mendel-3-peas.pdf>
+  - <http://www.esp.org/books/bateson/mendel/facsimile/contents/bateson-mendel-3-peas.pdf>
 
 > Additional supporting material and explanatory context were drawn from:
 
