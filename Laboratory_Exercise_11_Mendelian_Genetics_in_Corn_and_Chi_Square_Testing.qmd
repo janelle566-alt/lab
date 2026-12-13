@@ -122,25 +122,25 @@ Suppose you cross parental genotypes **PP × p\*p\***. Use the Punnett squares b
 
 **F1 Generation**
 
-  ---------------------------------------------------------------------------
-            **P**          **P**            
-  --------- -------------- ---------------- ---------------------------------
-   **p\***    Pp             Pp                 Phenotype ratio:
-
-   **p\***    Pp             Pp                 Genotype Ratio:
-  ---------------------------------------------------------------------------
++-------------+-------------+-------------+--------------------------+
+|             | **P**       | **P**       |                          |
++=============+:============+:============+==========================+
+| **p\***     | Pp          | Pp          | Phenotype ratio:         |
++-------------+-------------+-------------+--------------------------+
+| **p\***     | Pp          | Pp          | Genotype Ratio:          |
++-------------+-------------+-------------+--------------------------+
 
 Next, cross two of the prodigies from the F1 generation above (Pp\* x Pp\*)
 
 **F2 Generation**
 
-  --------------------------------------------------------------------------
-            **P**          **p\***           
-  --------- -------------- ----------------- -------------------------------
-    **P**       PP              Pp               Phenotype ratio:
-
-   **p\***     Pp              pp                Genotype Ratio:
-  --------------------------------------------------------------------------
++-------------+-------------+-------------+-------------------------+
+|             | **P**       | **p\***     |                         |
++=============+:============+:============+=========================+
+| **P**       | PP          | Pp          | Phenotype ratio:        |
++-------------+-------------+-------------+-------------------------+
+| **p\***     | Pp          | pp          | Genotype Ratio:         |
++-------------+-------------+-------------+-------------------------+
 
 **Note: P** refers to the dominant trait while **p\*** refers to the recessive trait.
 
@@ -186,7 +186,7 @@ The observed results follow a **3:1 ratio** (dominant: recessive).
 - Tall = 78
 
 - Short = 22\
-    Total = 100
+  Total = 100
 
 **Step 3: Expected Values**
 
@@ -281,15 +281,15 @@ Based on your information about the F2 progeny, complete the table below.
 
 **Table 11.1. Genotypic and Phenotypic Ratios**
 
-  ---------------------------------------------------------------------------------------
-   **Genotype**      **ratio**       **Phenotype**   **ratio**   **Percentage expected**
-  -------------- ------------------ --------------- ----------- -------------------------
-      **PP**          1                **Purple**        3        75
-
-     **Pp\***         2                **Yellow**        1        25
-
-    **p\*p\***        1                                           
-  ---------------------------------------------------------------------------------------
++--------------+------------+---------------+------------+-------------------------+
+| **Genotype** | **ratio**  | **Phenotype** | **ratio**  | **Percentage expected** |
++:============:+:==========:+:=============:+:==========:+:=======================:+
+| **PP**       | 1          | **Purple**    | 3          | 75                      |
++--------------+------------+---------------+------------+-------------------------+
+| **Pp\***     | 2          | **Yellow**    | 1          | 25                      |
++--------------+------------+---------------+------------+-------------------------+
+| **p\*p\***   | 1          |               |            |                         |
++--------------+------------+---------------+------------+-------------------------+
 
 Working in groups of two, have one student read out the seed phenotypes while the other records the data in Table xxx. The kernels in this activity represent the **F2 generation**, as shown in the Punnett square completed earlier. Begin at one end of a row and count the number of seeds for each color, making sure not to count any seed more than once. Do not mark or remove the seeds from the cob. Use the provided rubber bands to divide the cob into sections to make counting easier. Record the number of purple seeds, yellow seeds, and the total number of seeds below.
 
@@ -302,20 +302,14 @@ Observed Data**
 
 **Table 11.3 The number of purple (P) and yellow (p\*) kernels.**
 
-  -------------------------------------------------------------------------------------------------------
-                    **Row**                                                                  
-  ---------------- --------- ------- ------- ------- ------- ----------------- ------- ----- ------------
-   **Phenotypes**    **1**    **2**   **3**   **4**   **5**        **6**        **7**         **Total**
+|   | **Row** |   |   |   |   |   |   |   |   |
+|-------|:-----:|-------|-------|-------|-------|-------|-------|-------|-------|
+| **Phenotypes** | **1** | **2** | **3** | **4** | **5** | **6** | **7** |  | **Total** |
+| P | 19 | 21 | 24 | 24 | 26 | 27 | 23 |  | 164 |
+| p\* | 6 | 13 | 10 | 6 | 7 | 6 | 9 |  | 57 |
+|  |  |  |  |  |  | **Grand Total** |  |  |  |
 
-         P            19       21       24      24      26          27           23               164                                               
-
-        p\*           6        13        10     6       7           6            9                57                                                        
-
-                                                              **Grand Total**                
-  -------------------------------------------------------------------------------------------------------
-
-Dominant Trait:  164
-Recessive Trait:  57
+Dominant Trait: 164 Recessive Trait: 57
 
 Total Offspring: 221
 
@@ -360,11 +354,17 @@ Using the data you generated from table11.3, you are now going to determine if t
 |               |                  |              |                   |          |                      |
 |               |                  | **(E)**      | **D = (O-E)**     |          |                      |
 +===============+==================+==============+===================+==========+======================+
-| **Purple**    |      164         |    166       |        -2         |    4     |      0.0240963855    |
+| **Purple**    | ```              | 166          | ```               | 4        | ```                  |
+|               |  164             |              |    -2             |          |  0.0240963855        |
+|               | ```              |              | ```               |          | ```                  |
 +---------------+------------------+--------------+-------------------+----------+----------------------+
-| **Yellow**    |       57         |     55       |        2          |    4     |    0.0701754386      |
+| **Yellow**    | ```              | ```          | ```               | 4        | 0.0701754386         |
+|               |   57             | 55           |    2              |          |                      |
+|               | ```              | ```          | ```               |          |                      |
 +---------------+------------------+--------------+-------------------+----------+----------------------+
-| **Total**     |      221         |     221      |                   |          |   0.0722891565       |
+| **Total**     | ```              | ```          |                   |          | 0.0722891565         |
+|               |  221             | 221          |                   |          |                      |
+|               | ```              | ```          |                   |          |                      |
 +---------------+------------------+--------------+-------------------+----------+----------------------+
 |               |                  |              |                   |          | Sum of all D2/E = c2 |
 |               |                  |              |                   |          |                      |
@@ -394,7 +394,7 @@ Based on your chi-square results, how do your observed data compare to the predi
 - Wrinkled Yellow = 40
 
 - Wrinkled Green = 25\
-    Total = 320
+  Total = 320
 
 **Step 2: Expected Values**
 
@@ -442,12 +442,12 @@ The difference is **significant**. The observed data do not fit the expected 9:3
 **Key Rule**
 
 - If χ² is **less than** the critical value\
-    → Differences are due to chance\
-    → Accept the hypothesis
+  → Differences are due to chance\
+  → Accept the hypothesis
 
 - If χ² is **greater than** the critical value\
-    → Differences are significant\
-    → Reject the hypothesis
+  → Differences are significant\
+  → Reject the hypothesis
 
 **Important Points**
 
@@ -481,14 +481,14 @@ Common traits:
 
 - Kernel color: Purple vs white
 
-    - Purple is dominant
+  - Purple is dominant
 
 - Kernel texture: Round vs crinkled
 
-    - Round is dominant
+  - Round is dominant
 
-**\
-**![](images/lab11/fig-05.jpg){.no-invert width="4.129180883639545in" height="2.5345308398950133in"}
+**\**
+![](images/lab11/fig-05.jpg){.no-invert width="4.129180883639545in" height="2.5345308398950133in"}
 
 Photograph of an ear of corn showing four distinct kernel phenotypes arranged across the cob. The kernels vary in both color and texture. Category A shows purple, smooth kernels; Category B shows purple, shrunken kernels; Category C shows yellow, smooth kernels; and Category D shows yellow, shrunken kernels. The differences illustrate combinations of two traits: kernel color (purple vs. yellow) and kernel shape (smooth vs. shrunken). Biology corner.com, ND, CC SA By 4.0
 
@@ -538,19 +538,19 @@ Steps:
 
 **Table 11.5. Data Collected from 7 Rows of Corn**
 
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
-|                    |            | **Row** |          |       |       |       |       |       |
-+:==================:+:==========:+:=======:+:========:+:=====:+:=====:+:=====:+:=====:+:=====:+
-|                    |            | **1**   | **2**    | **3** | **4** | **5** | **6** | **7** |
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
-| > **Pheno t ypes** | **PR**     |         |          |       |       |       |       |       |
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
-|                    | **Pr\***   |         |          |       |       |       |       |       |
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
-|                    | **p\*R**   |         |          |       |       |       |       |       |
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
-|                    | **p\*r\*** |         |          |       |       |       |       |       |
-+--------------------+------------+---------+----------+-------+-------+-------+-------+-------+
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
+|                    |            | **Row** |       |       |       |       |       |       |
++:==================:+:==========:+:=======:+:=====:+:=====:+:=====:+:=====:+:=====:+:=====:+
+|                    |            | **1**   | **2** | **3** | **4** | **5** | **6** | **7** |
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
+| > **Pheno t ypes** | **PR**     |         |       |       |       |       |       |       |
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
+|                    | **Pr\***   |         |       |       |       |       |       |       |
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
+|                    | **p\*R**   |         |       |       |       |       |       |       |
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
+|                    | **p\*r\*** |         |       |       |       |       |       |       |
++--------------------+------------+---------+-------+-------+-------+-------+-------+-------+
 
 **Step 2: Calculate Chi-Square Components**
 
@@ -644,8 +644,7 @@ Address the following:
 
 5.  Why is chi-square analysis important in genetic studies?
 
-**\
-**
+**\**
 
 **Additional Learning Resources:**
 
@@ -653,13 +652,13 @@ Address the following:
 
 - **Chi Square Review**
 
-    - [**[Don\'t FEAR Chi Square! A Guide for AP Bio]{.underline}**](https://www.youtube.com/watch?v=Yrul3Jl2mVU)
+  - [[**Don't FEAR Chi Square! A Guide for AP Bio**]{.underline}](https://www.youtube.com/watch?v=Yrul3Jl2mVU)
 
-> **Don\'t FEAR Chi Square! A Guide for AP Bio Students,** [[\@sciencemusicvideos](https://www.youtube.com/@sciencemusicvideos/shorts)]{.underline}
+> **Don't FEAR Chi Square! A Guide for AP Bio Students,** [[\@sciencemusicvideos]{.underline}](https://www.youtube.com/@sciencemusicvideos/shorts)
 >
 > A complete and student friendly discussion of how to solve a Chi Square problem
 
-- **<https://youtu.be/HKDqlYSLt68?si=MPTSQYFcudMJvkZ_>**
+- [**https://youtu.be/HKDqlYSLt68?si=MPTSQYFcudMJvkZ\_**](https://youtu.be/HKDqlYSLt68?si=MPTSQYFcudMJvkZ_){.uri}
 
 > **Chi Square Test**, The Organic Chemistry Tutor, (7 minutes)
 >
@@ -667,19 +666,19 @@ Address the following:
 
 - **Corn Lab**
 
-    - [**[https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2]{.underline}**](https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2)
+  - [[**https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2**]{.underline}](https://youtu.be/D9956-GWOkA?si=AqsCbES_gWVWwFN2)
 
 > By Sixth Form Biology, **Chi Squared and the Corn Cobs (14 minutes)**
 >
 > A good step by step demonstration of the application of Chi Square in the corn lab.
 
-- **[<https://youtu.be/12Vcf4l_E6s?si=aigMtOuznSlPk3pk>]{.underline}**
+- [[**https://youtu.be/12Vcf4l_E6s?si=aigMtOuznSlPk3pk**]{.underline}](https://youtu.be/12Vcf4l_E6s?si=aigMtOuznSlPk3pk){.uri}
 
-> **By** [[Christan Fry.](https://www.youtube.com/@christanfry9763)]{.underline} **bio 2 chi square corn lab (9 minutes)**
+> **By** [[Christan Fry.]{.underline}](https://www.youtube.com/@christanfry9763) **bio 2 chi square corn lab (9 minutes)**
 >
 > A review of how a corn genetics lab could be approached and completed.
 
-- [**[https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o]{.underline}**](https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o)
+- [[**https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o**]{.underline}](https://youtu.be/OlKtfoy6V5w?si=uujzoMVOjtaD2o0o)
 
 > By Elements of Biology, **Lab_MaizeGenetics, (**29 minutes)
 >
@@ -687,54 +686,54 @@ Address the following:
 
 ## **Appendix: Corn Genetics and Chi-Square Testing Terms**
 
-  -------------------------------------------------------------------------------------------------------------------------------------
-  **Term**                        **Definition**
-  ------------------------------- -----------------------------------------------------------------------------------------------------
-  Allele                          Different forms of a gene inherited from each parent.
-
-  Chi-Square (χ²)                 A statistical test used to compare observed and expected data.
-
-  Critical Value                  The cutoff value used to determine if results are statistically significant.
-
-  Degrees of Freedom (df)         The number of independent categories used in a chi-square test, calculated as categories minus one.
-
-  Dihybrid Cross                  A genetic cross involving two traits.
-
-  Dominant                        An allele that is expressed when present, even if only one copy exists.
-
-  Expected Ratio                  The predicted proportion of phenotypes based on Mendelian genetics.
-
-  Genotype                        The genetic makeup (allele combination) of an organism.
-
-  Heterozygous                    Having two different alleles for a trait.
-
-  Homozygous                      Having two identical alleles for a trait.
-
-  Hypothesis                      A testable explanation or prediction about a scientific observation.
-
-  Law of Independent Assortment   Mendel's principle that alleles of different genes are inherited independently.
-
-  Law of Segregation              Mendel's principle that allele pairs separate during gamete formation.
-
-  Monohybrid Cross                A genetic cross involving a single trait.
-
-  Null Hypothesis                 The assumption that observed differences are due to chance.
-
-  Observed Data                   The actual results were collected during an experiment.
-
-  P-value                         The probability that observed differences are due to chance.
-
-  Pedigree                        A diagram used to track inheritance patterns in families.
-
-  Phenotype                       The observable traits of an organism.
-
-  Punnett Square                  A diagram used to predict genetic outcomes of crosses.
-
-  Ratio                           A comparison of quantities, often used to describe genetic outcomes.
-
-  Recessive                       An allele expressed only when two copies are present.
-
-  Significance Level              The threshold (commonly 0.05) used to determine statistical significance.
-
-  Test Statistic                  A calculated value (like chi-square) used to evaluate a hypothesis.
-  -------------------------------------------------------------------------------------------------------------------------------------
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| **Term**                      | **Definition**                                                                                      |
++:==============================+:====================================================================================================+
+| Allele                        | Different forms of a gene inherited from each parent.                                               |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Chi-Square (χ²)               | A statistical test used to compare observed and expected data.                                      |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Critical Value                | The cutoff value used to determine if results are statistically significant.                        |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Degrees of Freedom (df)       | The number of independent categories used in a chi-square test, calculated as categories minus one. |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Dihybrid Cross                | A genetic cross involving two traits.                                                               |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Dominant                      | An allele that is expressed when present, even if only one copy exists.                             |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Expected Ratio                | The predicted proportion of phenotypes based on Mendelian genetics.                                 |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Genotype                      | The genetic makeup (allele combination) of an organism.                                             |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Heterozygous                  | Having two different alleles for a trait.                                                           |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Homozygous                    | Having two identical alleles for a trait.                                                           |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Hypothesis                    | A testable explanation or prediction about a scientific observation.                                |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Law of Independent Assortment | Mendel's principle that alleles of different genes are inherited independently.                     |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Law of Segregation            | Mendel's principle that allele pairs separate during gamete formation.                              |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Monohybrid Cross              | A genetic cross involving a single trait.                                                           |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Null Hypothesis               | The assumption that observed differences are due to chance.                                         |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Observed Data                 | The actual results were collected during an experiment.                                             |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| P-value                       | The probability that observed differences are due to chance.                                        |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Pedigree                      | A diagram used to track inheritance patterns in families.                                           |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Phenotype                     | The observable traits of an organism.                                                               |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Punnett Square                | A diagram used to predict genetic outcomes of crosses.                                              |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Ratio                         | A comparison of quantities, often used to describe genetic outcomes.                                |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Recessive                     | An allele expressed only when two copies are present.                                               |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Significance Level            | The threshold (commonly 0.05) used to determine statistical significance.                           |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
+| Test Statistic                | A calculated value (like chi-square) used to evaluate a hypothesis.                                 |
++-------------------------------+-----------------------------------------------------------------------------------------------------+
